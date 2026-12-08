@@ -1,0 +1,14 @@
+streamlit>=1.40
+pypdf
+python-docx
+requests
+beautifulsoup4
+youtube-transcript-api
+scikit-learn
+google-genai
+groq
+gTTS
+edge-tts
+imageio-ffmpeg
+Pillow
+matplotlib
